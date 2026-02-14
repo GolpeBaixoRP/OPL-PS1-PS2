@@ -1,0 +1,1355 @@
+{
+    "destino": "D:/",
+    "jogos": {
+        "GOD OF WAR 2.iso": {
+            "path": "E:\\Jogos de PS2\\GOD OF WAR 2 PTBR\\GOD OF WAR 2 PTBR\\GAME\\GOD OF WAR 2.iso",
+            "size": 4065.84375,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "IOPRP300.IMG": {
+            "path": "E:\\Jogos de PS2\\GOD OF WAR 2 PTBR\\GOD OF WAR 2 PTBR\\GAME\\GOD OF WAR 2\\IOPRP300.IMG",
+            "size": 0.2654123306274414,
+            "type": "CD",
+            "action": "copy"
+        },
+        "GOD OF WAR.iso": {
+            "path": "E:\\Jogos de PS2\\GOD OF WAR PTBR\\GOD OF WAR PTBR\\GAME\\GOD OF WAR.iso",
+            "size": 4070.9375,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "007 - Everything or Nothing.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\007 - Everything or Nothing.iso",
+            "size": 3327.71875,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "007 - Quantum of Solace.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\007 - Quantum of Solace.iso",
+            "size": 4461.09375,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Alone in the Dark (2008).iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Alone in the Dark (2008).iso",
+            "size": 3424.34375,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "alvin e o esquilos.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\alvin e o esquilos.iso",
+            "size": 2059.5,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Anime Hero 1.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Anime Hero 1.iso",
+            "size": 3765.59375,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Anime Hero 2.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Anime Hero 2.iso",
+            "size": 1787.375,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Anime Hero 3.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Anime Hero 3.iso",
+            "size": 1831.40625,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Anime Hero Zero.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Anime Hero Zero.iso",
+            "size": 1829.25,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "AREA 51.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\AREA 51.iso",
+            "size": 3342.125,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Armored Core - Nexus (Disc 2) (Revolution).iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Armored Core - Nexus (Disc 2) (Revolution).iso",
+            "size": 4340.0625,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Armored Core - Nexus (USA) (Disc 1) (Evolution).iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Armored Core - Nexus (USA) (Disc 1) (Evolution).iso",
+            "size": 3759.625,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Armored Core - Silent Line.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Armored Core - Silent Line.iso",
+            "size": 1630.3125,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Armored Core 2 - Another Age.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Armored Core 2 - Another Age.iso",
+            "size": 3610.21875,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Armored Core 3.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Armored Core 3.iso",
+            "size": 1771.8125,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Armored Core.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Armored Core.iso",
+            "size": 2406.125,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Ben 10 - Alien Force.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Ben 10 - Alien Force.iso",
+            "size": 2242.15625,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Ben 10 - Protector of Earth.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Ben 10 - Protector of Earth.iso",
+            "size": 3242.96875,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Ben 10 Ultimate Alien.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Ben 10 Ultimate Alien.iso",
+            "size": 1598.64453125,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Black.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Black.iso",
+            "size": 3738.03125,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Blade II.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Blade II.iso",
+            "size": 1342.03125,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "BloodRayne.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\BloodRayne.iso",
+            "size": 1232.21875,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Bujingai - The Forsaken City.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Bujingai - The Forsaken City.iso",
+            "size": 3686.0,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Bully.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Bully.iso",
+            "size": 4422.03125,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Burnout 3 Takedown.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Burnout 3 Takedown.iso",
+            "size": 2734.96875,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Burnout Revange.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Burnout Revange.iso",
+            "size": 3481.34375,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Call of Duty 3.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Call of Duty 3.iso",
+            "size": 3557.5625,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Call of Duty World at War - Final Fronts.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Call of Duty World at War - Final Fronts.iso",
+            "size": 2658.0625,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Cars.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Cars.iso",
+            "size": 2901.875,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Castlevania - Curse of Darkness.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Castlevania - Curse of Darkness.iso",
+            "size": 3339.1875,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "CatWoman.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\CatWoman.iso",
+            "size": 1385.8125,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Chaos Legion.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Chaos Legion.iso",
+            "size": 4479.90625,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Cold Fear.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Cold Fear.iso",
+            "size": 3392.96875,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Colin McRae Rally 3.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Colin McRae Rally 3.iso",
+            "size": 3121.25,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Comandos strike force.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Comandos strike force.iso",
+            "size": 3045.6875,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Crash Mind of Over Mutant.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Crash Mind of Over Mutant.iso",
+            "size": 1915.65625,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Crash Tag Team Racing.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Crash Tag Team Racing.iso",
+            "size": 3369.75,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Crash Twinsanity.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Crash Twinsanity.iso",
+            "size": 2010.75,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Dance Dance Revolution - Disney Channel.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Dance Dance Revolution - Disney Channel.iso",
+            "size": 3800.65625,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Dance Dance Revolution - SuperNOVA 2.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Dance Dance Revolution - SuperNOVA 2.iso",
+            "size": 1256.65625,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Dance Dance Revolution X2.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Dance Dance Revolution X2.iso",
+            "size": 1209.15625,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "DarkWatch.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\DarkWatch.iso",
+            "size": 4437.9375,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Def Jam - Fight for NY.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Def Jam - Fight for NY.iso",
+            "size": 4477.09375,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Devil May Cry 1.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Devil May Cry 1.iso",
+            "size": 4482.625,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Devil May Cry 2 Disco 1 (Dante).iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Devil May Cry 2 Disco 1 (Dante).iso",
+            "size": 4481.09375,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Devil May Cry 2 Disco 2 (Lucia).iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Devil May Cry 2 Disco 2 (Lucia).iso",
+            "size": 4481.09375,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Devil May Cry 3 (Special Edition).iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Devil May Cry 3 (Special Edition).iso",
+            "size": 4206.40625,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Digimon Rumble Arena 2.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Digimon Rumble Arena 2.iso",
+            "size": 1271.5625,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Digimon World - Data Squad.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Digimon World - Data Squad.iso",
+            "size": 2778.46875,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "DINO STALKER.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\DINO STALKER.iso",
+            "size": 1486.5,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Dragon Ball Z - Budokai Tenkaichi 3 mod.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Dragon Ball Z - Budokai Tenkaichi 3 mod.iso",
+            "size": 3774.15625,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Dragon Ball Z Sagas.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Dragon Ball Z Sagas.iso",
+            "size": 1301.90625,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Dynasty Warriors 6.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Dynasty Warriors 6.iso",
+            "size": 4195.5,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "ERAGON.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\ERAGON.iso",
+            "size": 2636.875,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Evil Dead Regeneration.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Evil Dead Regeneration.iso",
+            "size": 2335.5,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Fatal Fury Battles Archives VOL.1.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Fatal Fury Battles Archives VOL.1.iso",
+            "size": 2117.0625,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "FIFA Street 1.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\FIFA Street 1.iso",
+            "size": 4481.0625,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "FullMetal Alchemist 1.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\FullMetal Alchemist 1.iso",
+            "size": 1837.9375,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "FullMetal Alchemist 2.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\FullMetal Alchemist 2.iso",
+            "size": 2233.46875,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "G-FORCE.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\G-FORCE.iso",
+            "size": 4096.65625,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "G.I. JOE - the Rise of Cobra.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\G.I. JOE - the Rise of Cobra.iso",
+            "size": 1803.9375,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "games.bin": {
+            "path": "E:\\Jogos de PS2\\DVD\\games.bin",
+            "size": 0.017108917236328125,
+            "type": "CD",
+            "action": "copy"
+        },
+        "GH3 System of a Down.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\GH3 System of a Down.iso",
+            "size": 2556.5625,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Ghost Busters.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Ghost Busters.iso",
+            "size": 2186.46875,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Ghost Recon.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Ghost Recon.iso",
+            "size": 1591.8125,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Gladius.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Gladius.iso",
+            "size": 2322.21875,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "God Hand.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\God Hand.iso",
+            "size": 1495.0625,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "GODAI ELEMENTAL FORCE.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\GODAI ELEMENTAL FORCE.iso",
+            "size": 418.125,
+            "type": "CD",
+            "action": "copy"
+        },
+        "Godfather.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Godfather.iso",
+            "size": 4099.0625,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "GTA - Liberty City Stories.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\GTA - Liberty City Stories.iso",
+            "size": 3824.25,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "GTA - San Andreas.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\GTA - San Andreas.iso",
+            "size": 4291.65625,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "GTA - Vice City.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\GTA - Vice City.iso",
+            "size": 4471.78125,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "GTA ANIME LEGEND.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\GTA ANIME LEGEND.iso",
+            "size": 3649.71875,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "GTA DEADPOOL.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\GTA DEADPOOL.iso",
+            "size": 4145.375,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Guitar Hero 1.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Guitar Hero 1.iso",
+            "size": 2193.75,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Guitar Hero Aerosmith.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Guitar Hero Aerosmith.iso",
+            "size": 4468.03125,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Guitar Hero Rocks the 80.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Guitar Hero Rocks the 80.iso",
+            "size": 1813.71875,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "GUN.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\GUN.iso",
+            "size": 2885.8125,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Gungrave Overdose.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Gungrave Overdose.iso",
+            "size": 3708.96875,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Harry Potter e o Enigma do Principe.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Harry Potter e o Enigma do Principe.iso",
+            "size": 4433.90625,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Headhurter Redemption.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Headhurter Redemption.iso",
+            "size": 3803.6875,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Hitman 2 Silent Assassin.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Hitman 2 Silent Assassin.iso",
+            "size": 1336.6875,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Hitman 3 Contracts.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Hitman 3 Contracts.iso",
+            "size": 4155.5,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Hitman 4 Blood Money.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Hitman 4 Blood Money.iso",
+            "size": 3008.15625,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Hulk - Ultimate Destruction.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Hulk - Ultimate Destruction.iso",
+            "size": 3951.8125,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "HULK.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\HULK.iso",
+            "size": 2701.125,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Judge Dredd - Dredd vs. Death.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Judge Dredd - Dredd vs. Death.iso",
+            "size": 1462.46875,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Just Cause.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Just Cause.iso",
+            "size": 2555.625,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Justice League Heroes.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Justice League Heroes.iso",
+            "size": 2437.75,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Kingdom Hearts.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Kingdom Hearts.iso",
+            "size": 2900.25,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Kung Fu Panda.iso": {
+            "path": "E:\\Retrobat-0800-janeiro-2026\\Retrobat\\roms\\ps2\\Kung Fu Panda.iso",
+            "size": 3986.03125,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "KUON.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\KUON.iso",
+            "size": 2013.59375,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "LEGO Batman.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\LEGO Batman.iso",
+            "size": 2052.84375,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Lego Indiana Jones - The Original Adventures.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Lego Indiana Jones - The Original Adventures.iso",
+            "size": 2298.21875,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Lego Star Wars - The Video Game.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Lego Star Wars - The Video Game.iso",
+            "size": 1507.375,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Lego Star Wars II - The Original Trilogy.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Lego Star Wars II - The Original Trilogy.iso",
+            "size": 2855.3125,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Mafia 1.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Mafia 1.iso",
+            "size": 3937.28125,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Manhunt 1.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Manhunt 1.iso",
+            "size": 4481.09375,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Marvel - Ultimate Alliance.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Marvel - Ultimate Alliance.iso",
+            "size": 2812.21875,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Marvel vs Capcom 2.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Marvel vs Capcom 2.iso",
+            "size": 219.3125,
+            "type": "CD",
+            "action": "copy"
+        },
+        "Maximo E Gaunlent.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Maximo E Gaunlent.iso",
+            "size": 4443.0,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Medal of Honor - European Assault.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Medal of Honor - European Assault.iso",
+            "size": 3678.46875,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Mega Man X Collection.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Mega Man X Collection.iso",
+            "size": 2784.65625,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Mercenaries - Playground of Destruction.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Mercenaries - Playground of Destruction.iso",
+            "size": 4479.03125,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Metal Gear Solid 2 - Substance.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Metal Gear Solid 2 - Substance.iso",
+            "size": 6138.5625,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Metal Slug Anthology.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Metal Slug Anthology.iso",
+            "size": 1311.90625,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Michigan Report from Hell.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Michigan Report from Hell.iso",
+            "size": 3915.5625,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Midnight Club 3 - DUB Edition Remix.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Midnight Club 3 - DUB Edition Remix.iso",
+            "size": 8144.34375,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Monster House.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Monster House.iso",
+            "size": 1266.8125,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Mortal Kombat - Armageddon.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Mortal Kombat - Armageddon.iso",
+            "size": 4164.5,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Mortal Kombat - Deadly Alliance.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Mortal Kombat - Deadly Alliance.iso",
+            "size": 2924.80078125,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Mortal Kombat - Deception.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Mortal Kombat - Deception.iso",
+            "size": 4460.8125,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Motion Gravure Series Nemoto Harumi.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Motion Gravure Series Nemoto Harumi.iso",
+            "size": 696.580078125,
+            "type": "CD",
+            "action": "copy"
+        },
+        "Motoqueiro Fantasma.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Motoqueiro Fantasma.iso",
+            "size": 2515.40625,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "N.B.A JAM.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\N.B.A JAM.iso",
+            "size": 2027.25,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Naruto - Ultimate Ninja 1.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Naruto - Ultimate Ninja 1.iso",
+            "size": 1445.09375,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Naruto - Ultimate Ninja 2.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Naruto - Ultimate Ninja 2.iso",
+            "size": 3942.8125,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Naruto - Ultimate Ninja 3.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Naruto - Ultimate Ninja 3.iso",
+            "size": 3858.3125,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Need for Speed - Carbon.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Need for Speed - Carbon.iso",
+            "size": 3527.375,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Need for Speed - Most Wanted (Black Edition).iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Need for Speed - Most Wanted (Black Edition).iso",
+            "size": 3531.6875,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Need for Speed - Underground 2.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Need for Speed - Underground 2.iso",
+            "size": 2741.4375,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "NeoGeo Battle Coliseum.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\NeoGeo Battle Coliseum.iso",
+            "size": 1898.375,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Nightshade.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Nightshade.iso",
+            "size": 3666.78125,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Okami.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Okami.iso",
+            "size": 3784.0625,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Onimusha 2 - Samurai's Destiny.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Onimusha 2 - Samurai's Destiny.iso",
+            "size": 3610.03125,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Onimusha 3.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Onimusha 3.iso",
+            "size": 2172.5625,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Onimusha Dawn of Dreams disco 1.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Onimusha Dawn of Dreams disco 1.iso",
+            "size": 4478.21875,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Onimusha Dawn of Dreams disco 2.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Onimusha Dawn of Dreams disco 2.iso",
+            "size": 4478.21875,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Os Incriveis.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Os Incriveis.iso",
+            "size": 1614.75,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Pac-Man World 3.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Pac-Man World 3.iso",
+            "size": 3443.46875,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "PES 2016.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\PES 2016.iso",
+            "size": 2624.09375,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Por Agua Abaixo.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Por Agua Abaixo.iso",
+            "size": 1722.34375,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "PROJEC;SNOWBLIND.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\PROJEC;SNOWBLIND.iso",
+            "size": 1698.8125,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Red Faction 2.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Red Faction 2.iso",
+            "size": 2145.25,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Red Ninja - End of Honor.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Red Ninja - End of Honor.iso",
+            "size": 2433.5,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Resident Evil - CODE Veronica.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Resident Evil - CODE Veronica.iso",
+            "size": 1796.71875,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Resident Evil - Outbreak.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Resident Evil - Outbreak.iso",
+            "size": 4481.09375,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Resident Evil 4.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Resident Evil 4.iso",
+            "size": 4230.34375,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Samurai Western.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Samurai Western.iso",
+            "size": 3270.25,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Scooby-Doo! And The Spooky Swamp.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Scooby-Doo! And The Spooky Swamp.iso",
+            "size": 1191.90625,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Scooby-Doo! First Frights.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Scooby-Doo! First Frights.iso",
+            "size": 2536.96875,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Scooby-Doo! Mystery Mayhem.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Scooby-Doo! Mystery Mayhem.iso",
+            "size": 3371.25,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Scooby-Doo! Night of 100 Frights.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Scooby-Doo! Night of 100 Frights.iso",
+            "size": 4273.28125,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Scooby-Doo! Unmasked.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Scooby-Doo! Unmasked.iso",
+            "size": 1192.09375,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Sega Classics Collection.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Sega Classics Collection.iso",
+            "size": 1331.5,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Sega Genesis Collection.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Sega Genesis Collection.iso",
+            "size": 3751.625,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Serious Sam Next Encounter.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Serious Sam Next Encounter.iso",
+            "size": 1172.09375,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Shadow of Rome.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Shadow of Rome.iso",
+            "size": 4496.5625,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Shinobi.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Shinobi.iso",
+            "size": 1242.90625,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Shrek 2.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Shrek 2.iso",
+            "size": 1206.0625,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Silent Hill - Shattered Memories.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Silent Hill - Shattered Memories.iso",
+            "size": 1383.5,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Silent Hill 2.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Silent Hill 2.iso",
+            "size": 4371.4375,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Silent Hill 3.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Silent Hill 3.iso",
+            "size": 3418.1875,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Silent Hill 4 - The Room.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Silent Hill 4 - The Room.iso",
+            "size": 3751.6875,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Silent Hill Origins.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Silent Hill Origins.iso",
+            "size": 2922.34375,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "SLUS_214.47.Guitar hero 2.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\SLUS_214.47.Guitar hero 2.iso",
+            "size": 4431.0625,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "SLUS_216.72.Guitar hero 3 - legends of rock.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\SLUS_216.72.Guitar hero 3 - legends of rock.iso",
+            "size": 4133.84375,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "SNK Arcade Classics Volume 1.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\SNK Arcade Classics Volume 1.iso",
+            "size": 4482.25,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "SNK vs Capcom 2.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\SNK vs Capcom 2.iso",
+            "size": 213.75,
+            "type": "CD",
+            "action": "copy"
+        },
+        "Sonic Heroes.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Sonic Heroes.iso",
+            "size": 4481.09375,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Sonic Riders.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Sonic Riders.iso",
+            "size": 1816.78125,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "SPAWN ARMAGEDDON.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\SPAWN ARMAGEDDON.iso",
+            "size": 1247.5625,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Spider-Man 3.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Spider-Man 3.iso",
+            "size": 3927.28125,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Spider-Man Friend or Foe.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Spider-Man Friend or Foe.iso",
+            "size": 4000.5,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "SpongeBob SquarePants Globs oF Doom.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\SpongeBob SquarePants Globs oF Doom.iso",
+            "size": 4116.53125,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Street Fighter Alpha Anthology.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Street Fighter Alpha Anthology.iso",
+            "size": 4481.09375,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Street Fighter Anniversary Collection.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Street Fighter Anniversary Collection.iso",
+            "size": 3248.78125,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Super Collection 7.784.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Super Collection 7.784.iso",
+            "size": 3531.03125,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Teen Titans.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Teen Titans.iso",
+            "size": 1176.8125,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Tekken 5.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Tekken 5.iso",
+            "size": 4275.84375,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Tekken Tag Tournament.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Tekken Tag Tournament.iso",
+            "size": 694.4121551513672,
+            "type": "CD",
+            "action": "copy"
+        },
+        "Tenchu Fatal Shadows.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Tenchu Fatal Shadows.iso",
+            "size": 3675.4375,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Tenchu Wrath of Heaven.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Tenchu Wrath of Heaven.iso",
+            "size": 3751.75,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "The DaVinci Code.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\The DaVinci Code.iso",
+            "size": 3262.15625,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "The FEAR Disco 1.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\The FEAR Disco 1.iso",
+            "size": 4439.90625,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "The King of Fighters - Maximum Impact 1.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\The King of Fighters - Maximum Impact 1.iso",
+            "size": 1175.125,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "The King of Fighters 2002 Unlimited Match.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\The King of Fighters 2002 Unlimited Match.iso",
+            "size": 4000.8125,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "The King of Fighters 2002-2003 (Disco 1).iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\The King of Fighters 2002-2003 (Disco 1).iso",
+            "size": 3394.15625,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "The King of Fighters 2006.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\The King of Fighters 2006.iso",
+            "size": 2042.28125,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "The King of Fighters 98 - Ultimate Match.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\The King of Fighters 98 - Ultimate Match.iso",
+            "size": 3147.3125,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "The Mummy - Tomb of the Dragon Emperor.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\The Mummy - Tomb of the Dragon Emperor.iso",
+            "size": 2033.375,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "The Simpsons Hit & Run.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\The Simpsons Hit & Run.iso",
+            "size": 2054.46875,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "The Sufferring Ties That Bind.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\The Sufferring Ties That Bind.iso",
+            "size": 3812.75,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "The Warriors.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\The Warriors.iso",
+            "size": 4096.90625,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "TMNT.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\TMNT.iso",
+            "size": 4461.09375,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Tomb Raider - Legend.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Tomb Raider - Legend.iso",
+            "size": 2880.5625,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Tomb Raider - Underworld.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Tomb Raider - Underworld.iso",
+            "size": 3036.5625,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Total Overdose.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Total Overdose.iso",
+            "size": 4475.25,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Toy Story 3.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Toy Story 3.iso",
+            "size": 1468.46875,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "True Crime N.Y.C.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\True Crime N.Y.C.iso",
+            "size": 3018.4375,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Ultimate Spider-Man.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Ultimate Spider-Man.iso",
+            "size": 3962.5,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Velozes e Furiosos.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Velozes e Furiosos.iso",
+            "size": 2208.15625,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Wall-E.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Wall-E.iso",
+            "size": 3076.4375,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "WWE SmackDown vs. Raw 2011.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\WWE SmackDown vs. Raw 2011.iso",
+            "size": 3283.28125,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Yu-Gi-Oh! The Duelists of the Roses.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Yu-Gi-Oh! The Duelists of the Roses.iso",
+            "size": 2014.90625,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Zatch Bell - Mamodo Battles.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Zatch Bell - Mamodo Battles.iso",
+            "size": 584.34375,
+            "type": "CD",
+            "action": "copy"
+        },
+        "Zatch Bell - Mamodo Fury.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Zatch Bell - Mamodo Fury.iso",
+            "size": 1984.71875,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Zone of the Enders - The 2nd Runner.iso": {
+            "path": "E:\\Jogos de PS2\\DVD\\Zone of the Enders - The 2nd Runner.iso",
+            "size": 2470.46875,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "2X1 BEN 10 VL 2.iso": {
+            "path": "E:\\Retrobat-0800-janeiro-2026\\Retrobat\\roms\\ps2\\2X1 BEN 10 VL 2.iso",
+            "size": 3841.71875,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Black (Europe) (En,Fr,De,Es,It).iso": {
+            "path": "E:\\Retrobat-0800-janeiro-2026\\Retrobat\\roms\\ps2\\Black (Europe) (En,Fr,De,Es,It).iso",
+            "size": 3733.25,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "CRASH3IN1.iso": {
+            "path": "E:\\Retrobat-0800-janeiro-2026\\Retrobat\\roms\\ps2\\CRASH3IN1.iso",
+            "size": 3880.71875,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Disney-Pixar Toy Story 3 (Europe) (En,Fr,De,Es,It,Nl).iso": {
+            "path": "E:\\Retrobat-0800-janeiro-2026\\Retrobat\\roms\\ps2\\Disney-Pixar Toy Story 3 (Europe) (En,Fr,De,Es,It,Nl).iso",
+            "size": 1522.375,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "DragonBall Z - Budokai 3 - Collector's Edition (Europe) (En,Ja,Fr,De,Es,It).iso": {
+            "path": "E:\\Retrobat-0800-janeiro-2026\\Retrobat\\roms\\ps2\\DragonBall Z - Budokai 3 - Collector's Edition (Europe) (En,Ja,Fr,De,Es,It).iso",
+            "size": 4442.03125,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Kung Fu Panda PS2 PAL.iso": {
+            "path": "E:\\Retrobat-0800-janeiro-2026\\Retrobat\\roms\\ps2\\Kung Fu Panda PS2 PAL.iso",
+            "size": 4094.46875,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "MARVEL vs CAPCOM 2 (New Age of Heroes) (NTSC-J) ISO.iso": {
+            "path": "E:\\Retrobat-0800-janeiro-2026\\Retrobat\\roms\\ps2\\MARVEL vs CAPCOM 2 (New Age of Heroes) (NTSC-J) ISO.iso",
+            "size": 198.73046875,
+            "type": "CD",
+            "action": "copy"
+        },
+        "Medal of Honor - Les Faucons de Guerre (France).iso": {
+            "path": "E:\\Retrobat-0800-janeiro-2026\\Retrobat\\roms\\ps2\\Medal of Honor - Les Faucons de Guerre (France).iso",
+            "size": 3591.625,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Naruto Shippuden - Ultimate Ninja 5 (Europe).iso": {
+            "path": "E:\\Retrobat-0800-janeiro-2026\\Retrobat\\roms\\ps2\\Naruto Shippuden - Ultimate Ninja 5 (Europe).iso",
+            "size": 1837.0,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "PES 2014.iso": {
+            "path": "E:\\Retrobat-0800-janeiro-2026\\Retrobat\\roms\\ps2\\PES 2014.iso",
+            "size": 2760.59375,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Prince of Persia - The Sands of Time.iso": {
+            "path": "E:\\Retrobat-0800-janeiro-2026\\Retrobat\\roms\\ps2\\Prince of Persia - The Sands of Time.iso",
+            "size": 2298.09375,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Punisher, The (USA) (patched).iso": {
+            "path": "E:\\Retrobat-0800-janeiro-2026\\Retrobat\\roms\\ps2\\Punisher, The (USA) (patched).iso",
+            "size": 1898.28125,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "SLES_533.81.KOF 2002.iso": {
+            "path": "E:\\Retrobat-0800-janeiro-2026\\Retrobat\\roms\\ps2\\SLES_533.81.KOF 2002.iso",
+            "size": 370.748046875,
+            "type": "CD",
+            "action": "copy"
+        },
+        "SLES_541.86.DEVIL MAY CRY 3 PTBR.iso": {
+            "path": "E:\\Retrobat-0800-janeiro-2026\\Retrobat\\roms\\ps2\\SLES_541.86.DEVIL MAY CRY 3 PTBR.iso",
+            "size": 2718.875,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "SLPM_663.74 WE11 All Kitservers.iso": {
+            "path": "E:\\Retrobat-0800-janeiro-2026\\Retrobat\\roms\\ps2\\SLPM_663.74 WE11 All Kitservers.iso",
+            "size": 2665.96875,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "SLPM_663.74.Bomba Patch - Copa Do Mundo 2010.iso": {
+            "path": "E:\\Retrobat-0800-janeiro-2026\\Retrobat\\roms\\ps2\\SLPM_663.74.Bomba Patch - Copa Do Mundo 2010.iso",
+            "size": 1632.5625,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "SLPS_258.37.Narutimate_Accel_2.iso": {
+            "path": "E:\\Retrobat-0800-janeiro-2026\\Retrobat\\roms\\ps2\\SLPS_258.37.Narutimate_Accel_2.iso",
+            "size": 1839.09375,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "SLUS_207.38.Van Helsing PT-BR.iso": {
+            "path": "E:\\Retrobat-0800-janeiro-2026\\Retrobat\\roms\\ps2\\SLUS_207.38.Van Helsing PT-BR.iso",
+            "size": 1556.09375,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "SLUS_209.41.Hulk-Ultimate Destruction.iso": {
+            "path": "E:\\Retrobat-0800-janeiro-2026\\Retrobat\\roms\\ps2\\SLUS_209.41.Hulk-Ultimate Destruction.iso",
+            "size": 3951.8125,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "SLUS_209.98.Dragon Ball Z Budokai 3.iso": {
+            "path": "E:\\Retrobat-0800-janeiro-2026\\Retrobat\\roms\\ps2\\SLUS_209.98.Dragon Ball Z Budokai 3.iso",
+            "size": 4442.03125,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "SLUS_210.16.25TO LIFE.iso": {
+            "path": "E:\\Retrobat-0800-janeiro-2026\\Retrobat\\roms\\ps2\\SLUS_210.16.25TO LIFE.iso",
+            "size": 1815.03125,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "SLUS_211.47.FIFA Street.iso": {
+            "path": "E:\\Retrobat-0800-janeiro-2026\\Retrobat\\roms\\ps2\\SLUS_211.47.FIFA Street.iso",
+            "size": 4481.0625,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "SLUS_212.69.BULLY PTBR.iso": {
+            "path": "E:\\Retrobat-0800-janeiro-2026\\Retrobat\\roms\\ps2\\SLUS_212.69.BULLY PTBR.iso",
+            "size": 3584.15625,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "Splinter Cell Double Agent Preview June 2006.ISO": {
+            "path": "E:\\Retrobat-0800-janeiro-2026\\Retrobat\\roms\\ps2\\Splinter Cell Double Agent Preview June 2006.ISO",
+            "size": 2336.21875,
+            "type": "DVD",
+            "action": "copy"
+        },
+        "[PS2](2004) Tekken 5.iso": {
+            "path": "E:\\Retrobat-0800-janeiro-2026\\Retrobat\\roms\\ps2\\[PS2](2004) Tekken 5.iso",
+            "size": 4275.84375,
+            "type": "DVD",
+            "action": "copy"
+        }
+    }
+}

@@ -1,0 +1,360 @@
+{
+    "destino": "D:/",
+    "jogos": {
+        "Crash Bandicoot - Quality of Life (v1.1).bin": {
+            "path": "E:/Python app/jogos  ps1 para converter\\Crash Bandicoot - Quality of Life (v1.1).bin",
+            "size": 602.8018341064453,
+            "type": "BIN"
+        },
+        "Crash Bandicoot - Quality of Life (v1.1).cue": {
+            "path": "E:/Python app/jogos  ps1 para converter\\Crash Bandicoot - Quality of Life (v1.1).cue",
+            "size": 0.0001010894775390625,
+            "type": "CUE"
+        },
+        "Legacy of Kain - Soul Reaver (Spain).bin": {
+            "path": "E:/Python app/jogos  ps1 para converter\\Legacy of Kain - Soul Reaver (Spain).bin",
+            "size": 684.6212768554688,
+            "type": "BIN"
+        },
+        "Legacy of Kain - Soul Reaver (Spain).cue": {
+            "path": "E:/Python app/jogos  ps1 para converter\\Legacy of Kain - Soul Reaver (Spain).cue",
+            "size": 9.72747802734375e-05,
+            "type": "CUE"
+        },
+        "Tomb Raiders (Japan) (Track 01).bin": {
+            "path": "E:/Python app/jogos  ps1 para converter\\Tomb Raiders (Japan) (Track 01).bin",
+            "size": 278.9604034423828,
+            "type": "BIN"
+        },
+        "Tomb Raiders (Japan) (Track 02).bin": {
+            "path": "E:/Python app/jogos  ps1 para converter\\Tomb Raiders (Japan) (Track 02).bin",
+            "size": 33.06916809082031,
+            "type": "BIN"
+        },
+        "Tomb Raiders (Japan) (Track 03).bin": {
+            "path": "E:/Python app/jogos  ps1 para converter\\Tomb Raiders (Japan) (Track 03).bin",
+            "size": 10.762115478515625,
+            "type": "BIN"
+        },
+        "Tomb Raiders (Japan) (Track 04).bin": {
+            "path": "E:/Python app/jogos  ps1 para converter\\Tomb Raiders (Japan) (Track 04).bin",
+            "size": 20.779541015625,
+            "type": "BIN"
+        },
+        "Tomb Raiders (Japan) (Track 05).bin": {
+            "path": "E:/Python app/jogos  ps1 para converter\\Tomb Raiders (Japan) (Track 05).bin",
+            "size": 20.212051391601562,
+            "type": "BIN"
+        },
+        "Tomb Raiders (Japan) (Track 06).bin": {
+            "path": "E:/Python app/jogos  ps1 para converter\\Tomb Raiders (Japan) (Track 06).bin",
+            "size": 12.951324462890625,
+            "type": "BIN"
+        },
+        "Tomb Raiders (Japan) (Track 07).bin": {
+            "path": "E:/Python app/jogos  ps1 para converter\\Tomb Raiders (Japan) (Track 07).bin",
+            "size": 9.400588989257812,
+            "type": "BIN"
+        },
+        "Tomb Raiders (Japan) (Track 08).bin": {
+            "path": "E:/Python app/jogos  ps1 para converter\\Tomb Raiders (Japan) (Track 08).bin",
+            "size": 11.482131958007812,
+            "type": "BIN"
+        },
+        "Tomb Raiders (Japan) (Track 09).bin": {
+            "path": "E:/Python app/jogos  ps1 para converter\\Tomb Raiders (Japan) (Track 09).bin",
+            "size": 6.742584228515625,
+            "type": "BIN"
+        },
+        "Tomb Raiders (Japan) (Track 10).bin": {
+            "path": "E:/Python app/jogos  ps1 para converter\\Tomb Raiders (Japan) (Track 10).bin",
+            "size": 13.337127685546875,
+            "type": "BIN"
+        },
+        "Tomb Raiders (Japan) (Track 11).bin": {
+            "path": "E:/Python app/jogos  ps1 para converter\\Tomb Raiders (Japan) (Track 11).bin",
+            "size": 1.4288177490234375,
+            "type": "BIN"
+        },
+        "Tomb Raiders (Japan) (Track 12).bin": {
+            "path": "E:/Python app/jogos  ps1 para converter\\Tomb Raiders (Japan) (Track 12).bin",
+            "size": 2.52117919921875,
+            "type": "BIN"
+        },
+        "Tomb Raiders (Japan) (Track 13).bin": {
+            "path": "E:/Python app/jogos  ps1 para converter\\Tomb Raiders (Japan) (Track 13).bin",
+            "size": 1.184326171875,
+            "type": "BIN"
+        },
+        "Tomb Raiders (Japan) (Track 14).bin": {
+            "path": "E:/Python app/jogos  ps1 para converter\\Tomb Raiders (Japan) (Track 14).bin",
+            "size": 2.0299530029296875,
+            "type": "BIN"
+        },
+        "Tomb Raiders (Japan) (Track 15).bin": {
+            "path": "E:/Python app/jogos  ps1 para converter\\Tomb Raiders (Japan) (Track 15).bin",
+            "size": 1.85723876953125,
+            "type": "BIN"
+        },
+        "Tomb Raiders (Japan) (Track 16).bin": {
+            "path": "E:/Python app/jogos  ps1 para converter\\Tomb Raiders (Japan) (Track 16).bin",
+            "size": 6.5339813232421875,
+            "type": "BIN"
+        },
+        "Tomb Raiders (Japan) (Track 17).bin": {
+            "path": "E:/Python app/jogos  ps1 para converter\\Tomb Raiders (Japan) (Track 17).bin",
+            "size": 7.209136962890625,
+            "type": "BIN"
+        },
+        "Tomb Raiders (Japan) (Track 18).bin": {
+            "path": "E:/Python app/jogos  ps1 para converter\\Tomb Raiders (Japan) (Track 18).bin",
+            "size": 4.2595367431640625,
+            "type": "BIN"
+        },
+        "Tomb Raiders (Japan) (Track 19).bin": {
+            "path": "E:/Python app/jogos  ps1 para converter\\Tomb Raiders (Japan) (Track 19).bin",
+            "size": 14.905014038085938,
+            "type": "BIN"
+        },
+        "Tomb Raiders (Japan) (Track 20).bin": {
+            "path": "E:/Python app/jogos  ps1 para converter\\Tomb Raiders (Japan) (Track 20).bin",
+            "size": 9.122451782226562,
+            "type": "BIN"
+        },
+        "Tomb Raiders (Japan) (Track 21).bin": {
+            "path": "E:/Python app/jogos  ps1 para converter\\Tomb Raiders (Japan) (Track 21).bin",
+            "size": 6.93548583984375,
+            "type": "BIN"
+        },
+        "Tomb Raiders (Japan) (Track 22).bin": {
+            "path": "E:/Python app/jogos  ps1 para converter\\Tomb Raiders (Japan) (Track 22).bin",
+            "size": 10.670150756835938,
+            "type": "BIN"
+        },
+        "Tomb Raiders (Japan) (Track 23).bin": {
+            "path": "E:/Python app/jogos  ps1 para converter\\Tomb Raiders (Japan) (Track 23).bin",
+            "size": 9.425262451171875,
+            "type": "BIN"
+        },
+        "Tomb Raiders (Japan) (Track 24).bin": {
+            "path": "E:/Python app/jogos  ps1 para converter\\Tomb Raiders (Japan) (Track 24).bin",
+            "size": 2.5862274169921875,
+            "type": "BIN"
+        },
+        "Tomb Raiders (Japan) (Track 25).bin": {
+            "path": "E:/Python app/jogos  ps1 para converter\\Tomb Raiders (Japan) (Track 25).bin",
+            "size": 6.0405120849609375,
+            "type": "BIN"
+        },
+        "Tomb Raiders (Japan) (Track 26).bin": {
+            "path": "E:/Python app/jogos  ps1 para converter\\Tomb Raiders (Japan) (Track 26).bin",
+            "size": 1.1775970458984375,
+            "type": "BIN"
+        },
+        "Tomb Raiders (Japan) (Track 27).bin": {
+            "path": "E:/Python app/jogos  ps1 para converter\\Tomb Raiders (Japan) (Track 27).bin",
+            "size": 1.1775970458984375,
+            "type": "BIN"
+        },
+        "Tomb Raiders (Japan) (Track 28).bin": {
+            "path": "E:/Python app/jogos  ps1 para converter\\Tomb Raiders (Japan) (Track 28).bin",
+            "size": 1.1775970458984375,
+            "type": "BIN"
+        },
+        "Tomb Raiders (Japan) (Track 29).bin": {
+            "path": "E:/Python app/jogos  ps1 para converter\\Tomb Raiders (Japan) (Track 29).bin",
+            "size": 1.35479736328125,
+            "type": "BIN"
+        },
+        "Tomb Raiders (Japan) (Track 30).bin": {
+            "path": "E:/Python app/jogos  ps1 para converter\\Tomb Raiders (Japan) (Track 30).bin",
+            "size": 1.4691925048828125,
+            "type": "BIN"
+        },
+        "Tomb Raiders (Japan) (Track 31).bin": {
+            "path": "E:/Python app/jogos  ps1 para converter\\Tomb Raiders (Japan) (Track 31).bin",
+            "size": 1.35479736328125,
+            "type": "BIN"
+        },
+        "Tomb Raiders (Japan) (Track 32).bin": {
+            "path": "E:/Python app/jogos  ps1 para converter\\Tomb Raiders (Japan) (Track 32).bin",
+            "size": 1.1775970458984375,
+            "type": "BIN"
+        },
+        "Tomb Raiders (Japan) (Track 33).bin": {
+            "path": "E:/Python app/jogos  ps1 para converter\\Tomb Raiders (Japan) (Track 33).bin",
+            "size": 1.1775970458984375,
+            "type": "BIN"
+        },
+        "Tomb Raiders (Japan) (Track 34).bin": {
+            "path": "E:/Python app/jogos  ps1 para converter\\Tomb Raiders (Japan) (Track 34).bin",
+            "size": 1.1775970458984375,
+            "type": "BIN"
+        },
+        "Tomb Raiders (Japan) (Track 35).bin": {
+            "path": "E:/Python app/jogos  ps1 para converter\\Tomb Raiders (Japan) (Track 35).bin",
+            "size": 1.1775970458984375,
+            "type": "BIN"
+        },
+        "Tomb Raiders (Japan) (Track 36).bin": {
+            "path": "E:/Python app/jogos  ps1 para converter\\Tomb Raiders (Japan) (Track 36).bin",
+            "size": 2.21612548828125,
+            "type": "BIN"
+        },
+        "Tomb Raiders (Japan) (Track 37).bin": {
+            "path": "E:/Python app/jogos  ps1 para converter\\Tomb Raiders (Japan) (Track 37).bin",
+            "size": 1.179840087890625,
+            "type": "BIN"
+        },
+        "Tomb Raiders (Japan) (Track 38).bin": {
+            "path": "E:/Python app/jogos  ps1 para converter\\Tomb Raiders (Japan) (Track 38).bin",
+            "size": 1.179840087890625,
+            "type": "BIN"
+        },
+        "Tomb Raiders (Japan) (Track 39).bin": {
+            "path": "E:/Python app/jogos  ps1 para converter\\Tomb Raiders (Japan) (Track 39).bin",
+            "size": 3.2725982666015625,
+            "type": "BIN"
+        },
+        "Tomb Raiders (Japan) (Track 40).bin": {
+            "path": "E:/Python app/jogos  ps1 para converter\\Tomb Raiders (Japan) (Track 40).bin",
+            "size": 2.095001220703125,
+            "type": "BIN"
+        },
+        "Tomb Raiders (Japan) (Track 41).bin": {
+            "path": "E:/Python app/jogos  ps1 para converter\\Tomb Raiders (Japan) (Track 41).bin",
+            "size": 1.1775970458984375,
+            "type": "BIN"
+        },
+        "Tomb Raiders (Japan) (Track 42).bin": {
+            "path": "E:/Python app/jogos  ps1 para converter\\Tomb Raiders (Japan) (Track 42).bin",
+            "size": 1.1775970458984375,
+            "type": "BIN"
+        },
+        "Tomb Raiders (Japan) (Track 43).bin": {
+            "path": "E:/Python app/jogos  ps1 para converter\\Tomb Raiders (Japan) (Track 43).bin",
+            "size": 2.548095703125,
+            "type": "BIN"
+        },
+        "Tomb Raiders (Japan) (Track 44).bin": {
+            "path": "E:/Python app/jogos  ps1 para converter\\Tomb Raiders (Japan) (Track 44).bin",
+            "size": 1.466949462890625,
+            "type": "BIN"
+        },
+        "Tomb Raiders (Japan) (Track 45).bin": {
+            "path": "E:/Python app/jogos  ps1 para converter\\Tomb Raiders (Japan) (Track 45).bin",
+            "size": 2.1062164306640625,
+            "type": "BIN"
+        },
+        "Tomb Raiders (Japan) (Track 46).bin": {
+            "path": "E:/Python app/jogos  ps1 para converter\\Tomb Raiders (Japan) (Track 46).bin",
+            "size": 1.1775970458984375,
+            "type": "BIN"
+        },
+        "Tomb Raiders (Japan) (Track 47).bin": {
+            "path": "E:/Python app/jogos  ps1 para converter\\Tomb Raiders (Japan) (Track 47).bin",
+            "size": 1.1775970458984375,
+            "type": "BIN"
+        },
+        "Tomb Raiders (Japan) (Track 48).bin": {
+            "path": "E:/Python app/jogos  ps1 para converter\\Tomb Raiders (Japan) (Track 48).bin",
+            "size": 1.1775970458984375,
+            "type": "BIN"
+        },
+        "Tomb Raiders (Japan) (Track 49).bin": {
+            "path": "E:/Python app/jogos  ps1 para converter\\Tomb Raiders (Japan) (Track 49).bin",
+            "size": 3.4879302978515625,
+            "type": "BIN"
+        },
+        "Tomb Raiders (Japan) (Track 50).bin": {
+            "path": "E:/Python app/jogos  ps1 para converter\\Tomb Raiders (Japan) (Track 50).bin",
+            "size": 1.1775970458984375,
+            "type": "BIN"
+        },
+        "Tomb Raiders (Japan) (Track 51).bin": {
+            "path": "E:/Python app/jogos  ps1 para converter\\Tomb Raiders (Japan) (Track 51).bin",
+            "size": 1.179840087890625,
+            "type": "BIN"
+        },
+        "Tomb Raiders (Japan) (Track 52).bin": {
+            "path": "E:/Python app/jogos  ps1 para converter\\Tomb Raiders (Japan) (Track 52).bin",
+            "size": 1.1775970458984375,
+            "type": "BIN"
+        },
+        "Tomb Raiders (Japan) (Track 53).bin": {
+            "path": "E:/Python app/jogos  ps1 para converter\\Tomb Raiders (Japan) (Track 53).bin",
+            "size": 1.24713134765625,
+            "type": "BIN"
+        },
+        "Tomb Raiders (Japan) (Track 54).bin": {
+            "path": "E:/Python app/jogos  ps1 para converter\\Tomb Raiders (Japan) (Track 54).bin",
+            "size": 1.1775970458984375,
+            "type": "BIN"
+        },
+        "Tomb Raiders (Japan) (Track 55).bin": {
+            "path": "E:/Python app/jogos  ps1 para converter\\Tomb Raiders (Japan) (Track 55).bin",
+            "size": 3.22100830078125,
+            "type": "BIN"
+        },
+        "Tomb Raiders (Japan) (Track 56).bin": {
+            "path": "E:/Python app/jogos  ps1 para converter\\Tomb Raiders (Japan) (Track 56).bin",
+            "size": 1.1775970458984375,
+            "type": "BIN"
+        },
+        "Tomb Raiders (Japan) (Track 57).bin": {
+            "path": "E:/Python app/jogos  ps1 para converter\\Tomb Raiders (Japan) (Track 57).bin",
+            "size": 33.06916809082031,
+            "type": "BIN"
+        },
+        "Tomb Raiders (Japan).cue": {
+            "path": "E:/Python app/jogos  ps1 para converter\\Tomb Raiders (Japan).cue",
+            "size": 0.006234169006347656,
+            "type": "CUE"
+        },
+        "Who Wants to Be a Millionaire - 2nd Edition (Europe).bin": {
+            "path": "E:/Python app/jogos  ps1 para converter\\Who Wants to Be a Millionaire - 2nd Edition (Europe).bin",
+            "size": 420.73187255859375,
+            "type": "BIN"
+        },
+        "Who Wants to Be a Millionaire - 2nd Edition (Europe).cue": {
+            "path": "E:/Python app/jogos  ps1 para converter\\Who Wants to Be a Millionaire - 2nd Edition (Europe).cue",
+            "size": 0.0001125335693359375,
+            "type": "CUE"
+        },
+        "SLPS_035.53.Naruto - Shinobi no Sato no Jintori Gassen.VCD": {
+            "path": "E:/Jogos de PS2/POPS\\SLPS_035.53.Naruto - Shinobi no Sato no Jintori Gassen.VCD",
+            "size": 311.8878631591797,
+            "type": "VCD"
+        },
+        "SLUS_001.70.Resident Evil 1 PT-BR.VCD": {
+            "path": "E:/Jogos de PS2/POPS\\SLUS_001.70.Resident Evil 1 PT-BR.VCD",
+            "size": 650.1969146728516,
+            "type": "VCD"
+        },
+        "SLUS_006.01.Skullmonkeys.VCD": {
+            "path": "E:/Jogos de PS2/POPS\\SLUS_006.01.Skullmonkeys.VCD",
+            "size": 628.2801513671875,
+            "type": "VCD"
+        },
+        "SLUS_007.56.Resident Evil 2 (claire).VCD": {
+            "path": "E:/Jogos de PS2/POPS\\SLUS_007.56.Resident Evil 2 (claire).VCD",
+            "size": 676.8509826660156,
+            "type": "VCD"
+        },
+        "SLUS_009.23.Resident Evil 3 - Nemesis.VCD": {
+            "path": "E:/Jogos de PS2/POPS\\SLUS_009.23.Resident Evil 3 - Nemesis.VCD",
+            "size": 689.7103424072266,
+            "type": "VCD"
+        },
+        "SLUS_010.41.Chrono Cross CD1.VCD": {
+            "path": "E:/Jogos de PS2/POPS\\SLUS_010.41.Chrono Cross CD1.VCD",
+            "size": 703.5252380371094,
+            "type": "VCD"
+        },
+        "SLUS_014.04.Digimon Rumble Arena.VCD": {
+            "path": "E:/Jogos de PS2/POPS\\SLUS_014.04.Digimon Rumble Arena.VCD",
+            "size": 255.4663848876953,
+            "type": "VCD"
+        }
+    }
+}
